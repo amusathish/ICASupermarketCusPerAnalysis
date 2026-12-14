@@ -9,15 +9,22 @@ The Marketing Manager of ICA, a retail company that sells food products such as 
 The Marketing Manager wants to understand which Income - group customers spend the most on non-vegetarian products (meat and fish) and which purchasing channels those customers use most. The analysis looks at how annual household income relates to spending on meat and fish and to the use of each channel. The results will help ICA decide which customer groups to target and which channel to focus on.
 3. Dataset Review
 The dataset (Marketing Campaign.csv) has 2,240 rows and 29 original columns on customer demographics, income, family composition, product spending and purchasing behaviour. Wine and gold products are excluded because ICA does not sell them.
+Dataset:
+
+https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis/discussion
+
+We have coosen the dataste from kaggle. Here we would are focusing on the below problem
+
+How the Income affects the meat products(meat and fish) products for the past 2 years.
 Columns used:
 ●	Income: annual household income
 ●	MntMeatProducts, MntFishProducts: amount spent on meat and fish in the last two years
 ●	NumWebPurchases,NumCatalogPurchases,NumStorePurchases: number of purchases in each channel (counts, not amounts spent)
 ●	NumWebVisitsMonth: number of website visits per month
 Prior to performing the analysis, data quality checks were conducted using Python to clean the dataset. Records with irregularities were excluded, specifically 182 duplicate entries, 1 extreme income outlier (666,666). Following these adjustments, a total of 2,057 rows remained for analysis. Additionally, 24 missing income values will be added based on the mean/median value.
-4. Question of Interest
+5. Question of Interest
 How does annual household income influence spending on meat and fish products, and which purchasing channels do customers at different income levels use most?
-5. Two Patterns
+6. Two Patterns
 Pattern 1: Income and Meat_Fish_Spend. Compare average meat and fish spend across the income groups to see whether customers with higher incomes spend more on these products.
 ●	Meat_Fish_Spend = MntMeatProducts + MntFishProducts
 ●	Income_Group: four equal-sized groups, from lowest to highest income
